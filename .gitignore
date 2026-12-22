@@ -1,0 +1,10 @@
+/target/
+cuda/*.lib
+cuda/*.obj
+cuda/*.exp
+cuda/*.pdb
+*.dat
+*.key
+wallet*.json
+.DS_Store
+Thumbs.db
