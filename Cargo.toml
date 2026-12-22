@@ -1,0 +1,25 @@
+[package]
+name = "vyrion-vanity"
+version = "0.2.0"
+edition = "2021"
+description = "Fast multithreaded CPU + CUDA GPU vanity address generator for the Vyrion network"
+license = "MIT"
+
+[features]
+default = []
+cuda = []
+
+[dependencies]
+bs58 = "0.5.1"
+ed25519-compact = { version = "2.1.1", default-features = false, features = ["std"] }
+getrandom = "0.2.17"
+hex = "0.4.3"
+sha2 = "0.10.9"
+
+[workspace]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
